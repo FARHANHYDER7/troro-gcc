@@ -160,7 +160,9 @@ examples of mistakes already made and fixed once:
 
 | File | What's in it |
 |---|---|
-| [`docs/HANDOVER.md`](docs/HANDOVER.md) | Accounts, domain, DNS, what to change first |
 | [`docs/VERCEL-SETUP.md`](docs/VERCEL-SETUP.md) | One-time: connect this repo to Vercel |
 | [`docs/CONTENT-RULES.md`](docs/CONTENT-RULES.md) | Claims, regional law, review policy |
-| [`docs/SEO.md`](docs/SEO.md) | Current search position, what's been done, what's next |
+
+Handover notes, account details and the SEO report are held separately and shared
+directly with the site owner — they carry business data that doesn't belong in a
+public repository.
