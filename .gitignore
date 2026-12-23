@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Vercel CLI (vercel link writes .env.local with an OIDC token — never commit it)
+.vercel
+.env
+.env.*
+
+# Build artifacts
+troro-site.zip
+__pycache__/
+*.pyc

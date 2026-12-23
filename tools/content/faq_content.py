@@ -1,0 +1,113 @@
+# FAQ copy shared by the homepage and the landing pages (EN + AR).
+# Every figure comes from the brochure / film cards already on the site.
+# Answers are lists of paragraphs; {ppf} / {tint} / {quote} are replaced with links.
+
+HOME = {
+    "en": [
+        ("What is paint protection film (PPF)?",
+         ["A clear, self-healing film applied over your car's paint. It takes the stone chips, sand, scratches and bird droppings, so the factory paint underneath stays as new. TRORO PPF comes in gloss, matte, black gloss, matte black and colour finishes."]),
+        ("How long does TRORO paint protection film last?",
+         ["It depends on the film you choose. AX10 carries a 10-year warranty, AX7 Pro 7 years and AX5 5 years. See the full range on our {ppf}."]),
+        ("PPF or ceramic coating: which is better in the Gulf?",
+         ["A ceramic coating adds gloss and makes water bead, but it is far too thin to stop stone chips or deep scratches. PPF is a physical layer that absorbs them, and TRORO's self-healing top coat lets light scratches fade in the heat. Many owners combine the two: PPF on the paint, ceramic on top. Read our {l:ppf-vs-ceramic-coating|full comparison}."]),
+        ("Which TRORO window tint rejects the most heat?",
+         ["MQ Premium: 99.8% of infrared heat rejected, 100% of UV blocked up to 400 nm and 65% of total solar energy rejected. The GS Series rejects 96–97% of infrared and 99% of UV. Compare them on our {tint}."]),
+        ("What tint percentage is allowed in the UAE and Saudi Arabia?",
+         ["The UAE allows up to 50% on all windows except the front windshield, and Saudi Arabia's Traffic Department sets 30%. Kuwait and Oman allow 50%, while Bahrain and Qatar are stricter. See every country in our {l:window-tint-law-gcc|GCC tint law guide}."]),
+        ("What is TRORO?",
+         ["TRORO is a paint protection film and window film brand from TRORO International, headquartered in London, with a PPF division launched in April 2017. See the {l:troro-ppf|full range and specs}."]),
+        ("How do I get a price for TRORO film?",
+         ["{quote} with your car's make and model, your country and the film you're interested in, or message us on WhatsApp. Our GCC team replies with a tailored quote."]),
+        ("Which countries do you cover?",
+         ["The UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. TRORO is marketed in the GCC by Manzee Global DWC LLC, Dubai South."]),
+        ("Do you fit the film?",
+         ["No. TRORO GCC sells film only, and independent shops fit it. If you run a shop, see our {l:dealer|dealer and distributor page}."]),
+    ],
+    "ar": [
+        ("ما هو فيلم حماية الطلاء (PPF)؟",
+         ["فيلم شفاف ذاتي الإصلاح يُركَّب فوق طلاء سيارتك، فيتحمّل عنه ضربات الحصى والرمل والخدوش وفضلات الطيور، ويبقى طلاء المصنع تحته كالجديد. تتوفّر أفلام <bdi>TRORO</bdi> بلمسات لامعة ومطفية وأسود لامع وأسود مطفي وملوّنة."]),
+        ("كم يدوم فيلم حماية الطلاء من TRORO؟",
+         ["يعتمد ذلك على الفيلم الذي تختاره: يأتي <bdi>AX10</bdi> بضمان 10 سنوات، و<bdi>AX7 Pro</bdi> بضمان 7 سنوات، و<bdi>AX5</bdi> بضمان 5 سنوات. اطّلع على المجموعة كاملة في {ppf}."]),
+        ("فيلم PPF أم النانو سيراميك: أيهما أفضل في الخليج؟",
+         ["يضيف طلاء السيراميك لمعانًا ويجعل الماء يتكوّر، لكنه أرقّ بكثير من أن يوقف ضربات الحصى أو الخدوش العميقة. أما فيلم PPF فطبقة فعلية تمتصّها، وتسمح الطبقة العلوية ذاتية الإصلاح في <bdi>TRORO</bdi> للخدوش الخفيفة بالتلاشي مع الحرارة. ويجمع كثير من الملّاك بين الاثنين: فيلم PPF على الطلاء والسيراميك فوقه. اقرأ {l:ppf-vs-ceramic-coating|المقارنة الكاملة}."]),
+        ("أيّ تظليل من TRORO يصدّ أكبر قدر من الحرارة؟",
+         ["<bdi>MQ Premium</bdi>: يصدّ 99.8% من الأشعة تحت الحمراء، ويحجب 100% من الأشعة فوق البنفسجية حتى 400 نانومتر، ويصدّ 65% من إجمالي الطاقة الشمسية. أما سلسلة <bdi>GS</bdi> فتصدّ 96–97% من الأشعة تحت الحمراء و99% من الأشعة فوق البنفسجية. قارن بينها في {tint}."]),
+        ("كم نسبة التظليل المسموح بها في السعودية والإمارات؟",
+         ["تحدّد الإدارة العامة للمرور في السعودية نسبة 30%، وتسمح الإمارات بما يصل إلى 50% على كل النوافذ عدا الزجاج الأمامي. وتسمح الكويت وعُمان بنسبة 50%، بينما البحرين وقطر أشد. اطّلع على كل دولة في {l:window-tint-law-gcc|دليل نسب التظليل في الخليج}."]),
+        ("ما هي TRORO؟",
+         ["TRORO علامة لأفلام حماية الطلاء وأفلام النوافذ من TRORO International ومقرها لندن، وقد أُطلق قسم PPF فيها في أبريل 2017. اطّلع على {l:troro-ppf|المجموعة والمواصفات}."]),
+        ("كيف أحصل على سعر لأفلام TRORO؟",
+         ["{quote} مع طراز سيارتك وموديلها ودولتك والفيلم الذي يهمّك، أو راسلنا عبر واتساب. وسيردّ عليك فريقنا في الخليج بعرض سعر مخصّص."]),
+        ("ما الدول التي تغطّونها؟",
+         ["الإمارات والسعودية وقطر والكويت والبحرين وعُمان. تُسوَّق <bdi>TRORO</bdi> في دول الخليج عبر <bdi>Manzee Global DWC LLC</bdi>، دبي الجنوب."]),
+        ("هل تركّبون الفيلم؟",
+         ["لا. تبيع <bdi>TRORO</bdi> الخليج الفيلم فقط، وتركّبه محلات مستقلة. وإن كنت تدير محلًا فاطّلع على {l:dealer|صفحة الوكلاء والموزعين}."]),
+    ],
+}
+
+PPF = {
+    "en": [
+        ("How long does paint protection film last?",
+         ["TRORO films are backed by warranties that match their grade: AX10 10 years, AX7 Pro 7 years and AX5 5 years. Keeping the film clean and avoiding harsh solvents helps it look its best for longer."]),
+        ("Does PPF really heal scratches?",
+         ["Light scratches and swirl marks in the top coat fade with heat: Gulf sun, warm water or a heat gun. Deep cuts that go right through the film can't heal, but the film has done its job: the paint underneath is untouched."]),
+        ("PPF or ceramic coating?",
+         ["Ceramic coating adds gloss and water repellency but is too thin to stop stone chips. PPF is a physical barrier that absorbs them. Many owners choose PPF first and add a ceramic coating on top."]),
+        ("Will PPF change how my car looks?",
+         ["Gloss films (AX10, AX7 Pro, AX5) are near-invisible and keep the factory finish. AX3 Matte and AX4 Matte Black give a satin or matte look, AX6 adds deep black gloss, and Colour PPF changes the colour while protecting the paint."]),
+        ("Is PPF worth it in the UAE and Saudi Arabia?",
+         ["Gulf driving is hard on paint: sand and grit on the highway, stone chips at speed, and summers past 50°C that bake on bird droppings and fade colour. PPF takes that damage instead of the paint, which keeps the car looking new and protects its value."]),
+        ("Does PPF protect against sand and stone chips?",
+         ["Yes, that is its main job. The film is a tough, clear layer between the road and your paint, so sand, grit and stones hit the film instead of the clear coat. The front bumper, bonnet, mirrors and lower doors take the most hits on Gulf highways."]),
+    ],
+    "ar": [
+        ("كم يدوم فيلم حماية الطلاء؟",
+         ["تأتي أفلام <bdi>TRORO</bdi> بضمانات تتناسب مع فئتها: <bdi>AX10</bdi> عشر سنوات، و<bdi>AX7 Pro</bdi> سبع سنوات، و<bdi>AX5</bdi> خمس سنوات. ويساعد الحفاظ على نظافة الفيلم وتجنّب المذيبات القاسية على بقائه بأفضل مظهر لفترة أطول."]),
+        ("هل يُصلح فيلم PPF الخدوش فعلًا؟",
+         ["تتلاشى الخدوش الخفيفة وآثار الدوّامات في الطبقة العلوية مع الحرارة: شمس الخليج أو الماء الدافئ أو مسدس الحرارة. أما الجروح العميقة التي تخترق الفيلم بالكامل فلا تلتئم، لكن الفيلم يكون قد أدّى مهمته: الطلاء تحته سليم."]),
+        ("فيلم PPF أم السيراميك؟",
+         ["يضيف السيراميك لمعانًا ويطرد الماء، لكنه أرقّ من أن يوقف ضربات الحصى. أما فيلم PPF فحاجز فعلي يمتصّها. ويختار كثير من الملّاك فيلم PPF أولًا ثم يضيفون طبقة سيراميك فوقه."]),
+        ("هل يغيّر فيلم PPF شكل سيارتي؟",
+         ["الأفلام اللامعة (<bdi>AX10</bdi> و<bdi>AX7 Pro</bdi> و<bdi>AX5</bdi>) شبه غير مرئية وتحافظ على لمسة المصنع. ويمنح <bdi>AX3 Matte</bdi> و<bdi>AX4 Matte Black</bdi> مظهرًا ساتانيًا أو مطفيًا، ويضيف <bdi>AX6</bdi> لمعانًا أسود عميقًا، بينما يغيّر <bdi>Colour PPF</bdi> اللون ويحمي الطلاء في آنٍ واحد."]),
+        ("هل يستحق فيلم PPF في الإمارات والسعودية؟",
+         ["القيادة في الخليج قاسية على الطلاء: رمل وحصى على الطرق السريعة، وضربات حجارة عند السرعة، وصيف يتجاوز 50 درجة مئوية يُثبّت فضلات الطيور ويُبهت اللون. يتحمّل فيلم PPF هذا الضرر بدل الطلاء، فتبقى السيارة كالجديدة وتحافظ على قيمتها."]),
+        ("هل يحمي فيلم PPF من الرمل وضربات الحصى؟",
+         ["نعم، فهذه مهمته الأساسية. الفيلم طبقة شفافة متينة بين الطريق والطلاء، فيصطدم الرمل والأتربة والحصى بالفيلم بدل الطبقة الشفافة للطلاء. والصدّام الأمامي والغطاء والمرايا والأبواب السفلية هي الأكثر تعرّضًا على طرق الخليج السريعة."]),
+    ],
+}
+
+TINT = {
+    "en": [
+        ("What is the best window tint for Gulf heat?",
+         ["For the most heat rejection, MQ Premium: 99.8% of infrared rejected, 100% of UV blocked up to 400 nm and 65% of total solar energy rejected. If you want maximum clarity with strong protection, the GS Series rejects 96–97% of infrared and 99% of UV."]),
+        ("What do IR rejection, UV and TSER mean?",
+         ["Infrared (IR) rejection is how much of the heat you feel on your skin the film stops. UV is the share of ultraviolet blocked, which protects your skin and the interior. TSER (total solar energy rejected) counts all the sun's energy together, so it is the most honest single figure for how much cooler the cabin stays."]),
+        ("Is window tint legal in the UAE and Saudi Arabia?",
+         ["Yes, within limits. The UAE allows up to 50% on all windows except the front windshield, and Saudi Arabia's Traffic Department sets 30%. Each GCC country has its own rule and enforces it, so check the {l:window-tint-law-gcc|tint law guide} and choose a shade that is road-legal where you drive."]),
+        ("Does window tint make it hard to see at night?",
+         ["TRORO GS Series is built for clear visibility. If you drive a lot at night, choose a lighter shade: the heat and UV rejection come from the film's layers, not just from how dark it is."]),
+        ("Can I tint a sunroof or the windshield?",
+         ["A sunroof, yes: TRORO Sunroof Film cuts heat build-up and glare under glass roofs. The windshield is different. Kuwait and Bahrain don't allow film on it, and the other GCC countries restrict it, so check the {l:windshield-protection-film|windshield film rules} before choosing Windshield Film ZM Series, a near-invisible, UV-resistant layer that helps protect the glass from scratches and cracks."]),
+        ("Does window tint help the air-conditioning?",
+         ["Yes. By rejecting most of the infrared heat before it enters the cabin, a good film means the car heats up less while parked and the air-con cools it faster once you're driving. That's where the TSER figure matters: the higher it is, the less work for the air-con."]),
+    ],
+    "ar": [
+        ("ما أفضل تظليل لحرارة الخليج؟",
+         ["لأكبر قدر من صدّ الحرارة: <bdi>MQ Premium</bdi>، إذ يصدّ 99.8% من الأشعة تحت الحمراء، ويحجب 100% من الأشعة فوق البنفسجية حتى 400 نانومتر، ويصدّ 65% من إجمالي الطاقة الشمسية. وإن أردت أقصى وضوح مع حماية قوية، فسلسلة <bdi>GS</bdi> تصدّ 96–97% من الأشعة تحت الحمراء و99% من الأشعة فوق البنفسجية."]),
+        ("ماذا تعني نسب الأشعة تحت الحمراء والأشعة فوق البنفسجية و TSER؟",
+         ["صدّ الأشعة تحت الحمراء هو مقدار الحرارة التي تشعر بها على جلدك ويوقفها الفيلم. ونسبة الأشعة فوق البنفسجية هي ما يُحجب منها، ما يحمي بشرتك والمقصورة. أما <bdi>TSER</bdi> (إجمالي الطاقة الشمسية المصدودة) فيحسب طاقة الشمس كلها معًا، لذا فهو أصدق رقم واحد يبيّن مدى برودة المقصورة."]),
+        ("هل التظليل مسموح في الإمارات والسعودية؟",
+         ["نعم، ضمن حدود. تسمح الإمارات بما يصل إلى 50% على كل النوافذ عدا الزجاج الأمامي، وتحدّد الإدارة العامة للمرور في السعودية نسبة 30%. ولكل دولة خليجية قاعدتها التي تطبّقها، فراجع {l:window-tint-law-gcc|دليل نسب التظليل} واختر درجة مسموحة حيث تقود."]),
+        ("هل يصعّب التظليل الرؤية ليلًا؟",
+         ["صُمّمت سلسلة <bdi>GS</bdi> من <bdi>TRORO</bdi> لرؤية واضحة. وإن كنت تقود كثيرًا في الليل، فاختر درجة أفتح: فصدّ الحرارة والأشعة فوق البنفسجية يأتي من طبقات الفيلم، لا من درجة تعتيمه فقط."]),
+        ("هل يمكن تظليل فتحة السقف أو الزجاج الأمامي؟",
+         ["فتحة السقف نعم: يخفّف فيلم فتحة السقف من <bdi>TRORO</bdi> تراكم الحرارة والوهج تحت الأسقف الزجاجية. أما الزجاج الأمامي فمختلف، إذ لا تسمح الكويت والبحرين بالأفلام عليه وتقيّده بقية دول الخليج، فراجع {l:windshield-protection-film|قواعد أفلام الزجاج الأمامي} قبل اختيار فيلم سلسلة <bdi>ZM</bdi>، وهو طبقة شبه غير مرئية مقاومة للأشعة فوق البنفسجية تساعد على حماية الزجاج من الخدوش والتشققات."]),
+        ("هل يساعد التظليل المكيّف؟",
+         ["نعم. فعندما يصدّ الفيلم معظم الأشعة تحت الحمراء قبل دخولها المقصورة، تسخن السيارة أقل وهي متوقفة، ويبرّدها المكيّف أسرع عند القيادة. وهنا تبرز أهمية رقم <bdi>TSER</bdi>: كلما ارتفع، قلّ الجهد على المكيّف."]),
+    ],
+}
+
+LINKS = {
+    "en": {"ppf": "paint protection film page", "tint": "window tinting page", "quote": "Send us a quote request"},
+    "ar": {"ppf": "صفحة أفلام حماية الطلاء", "tint": "صفحة تظليل النوافذ", "quote": "أرسل لنا طلب عرض سعر"},
+}

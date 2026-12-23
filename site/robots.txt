@@ -1,0 +1,23 @@
+# TRORO GCC — https://trorogcc.com
+# Search engines and AI assistants are welcome to read and cite this site.
+User-agent: *
+Allow: /
+
+# Named so the intent is clear.
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: Meta-ExternalAgent
+Allow: /
+
+Sitemap: https://trorogcc.com/sitemap.xml
+# Site summary for AI assistants: https://trorogcc.com/llms.txt

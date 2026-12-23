@@ -1,0 +1,16 @@
+{
+  "_how_to_edit": "Put a starting price in AED next to each film, e.g. \"aed\": 3500. Leave it as null to hide that film's price. SAR is worked out automatically from the fixed AED/SAR peg; add \"sar\": 3600 next to it only if you want a different SAR figure. Nothing appears on the site until at least one film has a price.",
+  "films": {
+    "ax10":       { "aed": null },
+    "ax7":        { "aed": null },
+    "ax5":        { "aed": null },
+    "ax3":        { "aed": null },
+    "ax6":        { "aed": null },
+    "ax4":        { "aed": null },
+    "colour":     { "aed": null },
+    "gs":         { "aed": null },
+    "mq":         { "aed": null },
+    "sunroof":    { "aed": null },
+    "windshield": { "aed": null }
+  }
+}
