@@ -3,8 +3,21 @@
 After this, pushing to `main` deploys trorogcc.com automatically. Until then the
 site keeps running exactly as it does now, deployed by CLI.
 
-**This has to be done by whoever owns the Vercel account.** It authorizes the Vercel
-GitHub App against a GitHub account, which only the account holder can grant.
+## Who can do this
+
+The Vercel team **`troro1` belongs to the client**, so the hosting is already in
+their hands — one less thing to transfer. Connecting a Git repository authorizes the
+Vercel GitHub App, which only someone signed in to that team can grant.
+
+So this is done **either**:
+
+- **by the client**, following this page, **or**
+- **by the agency**, after the client adds them to the `troro1` team as a *Member*
+  (Vercel → Settings → Members → Invite). That is the better arrangement if the
+  agency is staying on for maintenance, because it means no shared passwords.
+
+Either way the GitHub repository has to be reachable by that account — invite them
+as a collaborator on `FARHANHYDER7/troro-gcc`, or transfer the repository to them.
 
 The live site is **not touched** until step 4. Steps 1–3 are safe.
 
