@@ -26,7 +26,8 @@ from guides_tint import TINT_GUIDES
 from pages_extra import HUB, BRAND, DEALER, HAMAD
 
 GUIDES = PPF_GUIDES + TINT_GUIDES
-TODAY = "2026-11-05"
+TODAY = "2026-12-23"          # last reviewed — bump when content is checked or changed
+PUBLISHED = "2026-11-05"      # when the guides first went live; never change this
 INDEXNOW_KEY = "c1c8c1adc925a0eee146fed8cd4a8fe6"
 
 SITE = os.path.join(REPO, "site")          # the deployed site
@@ -35,11 +36,11 @@ ARROW = '<svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor
 WA_ICON = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.05 21.5a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.57.93.95-3.48-.22-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.21 4.24-9.45 9.46-9.45 2.52 0 4.9.99 6.68 2.77a9.4 9.4 0 0 1 2.77 6.69c0 5.21-4.24 9.44-9.47 9.44zm8.05-17.5A11.32 11.32 0 0 0 12.05.67C5.78.67.68 5.77.67 12.04c0 2 .52 3.96 1.52 5.69L.57 23.33l5.73-1.5a11.35 11.35 0 0 0 5.74 1.46c6.27 0 11.37-5.1 11.38-11.37 0-3.04-1.18-5.9-3.33-8.05z"/></svg>'
 UI = {
     "en": {"home": "Home", "skip": "Skip to content", "crumbs": "Breadcrumb", "locale": "en_GB", "alt_locale": "ar_AR", "dir": "ltr", "site": "TRORO GCC",
-           "answer": "Short answer", "updated": "Updated", "date": "5 November 2026", "by": "By the TRORO GCC team", "toc": "On this page",
+           "answer": "Short answer", "updated": "Updated", "date": "23 December 2026", "by": "By the TRORO GCC team", "toc": "On this page",
            "sources": "Sources", "brochure": "TRORO brochure (film specifications)", "related": "Keep reading", "faq_label": "FAQ", "faq_h2": "Common questions",
            "review_note": "Real client reviews, shared with permission.", "guides": "Guides", "more_guides": "Read our PPF and window tint guides"},
     "ar": {"home": "الرئيسية", "skip": "انتقل إلى المحتوى", "crumbs": "مسار التنقل", "locale": "ar_AR", "alt_locale": "en_GB", "dir": "rtl", "site": "TRORO الخليج",
-           "answer": "الجواب المختصر", "updated": "آخر تحديث", "date": "5 نوفمبر 2026", "by": "من فريق <bdi>TRORO</bdi> الخليج", "toc": "في هذه الصفحة",
+           "answer": "الجواب المختصر", "updated": "آخر تحديث", "date": "23 ديسمبر 2026", "by": "من فريق <bdi>TRORO</bdi> الخليج", "toc": "في هذه الصفحة",
            "sources": "المصادر", "brochure": "كتيّب TRORO (مواصفات الأفلام)", "related": "تابع القراءة", "faq_label": "الأسئلة الشائعة", "faq_h2": "أسئلة شائعة",
            "review_note": "آراء عملاء حقيقية نُشرت بإذنهم، ومترجمة من الإنجليزية.", "guides": "الأدلة", "more_guides": "اقرأ أدلتنا عن أفلام PPF والتظليل"},
 }
@@ -675,7 +676,7 @@ def breadcrumb_ld(graph, lang, page, trail_abs):
 
 def article_ld(page, lang, c, used):
     return {"@type": "Article", "@id": page + "#article", "headline": plain(c["h1"]), "description": c["desc"], "inLanguage": lang,
-            "image": [D + "/og-image.jpg"], "datePublished": TODAY, "dateModified": TODAY,
+            "image": [D + "/og-image.jpg"], "datePublished": PUBLISHED, "dateModified": TODAY,
             "author": {"@id": D + "/#organization"}, "publisher": {"@id": D + "/#organization"},
             "mainEntityOfPage": {"@id": page + "#webpage"}, "citation": [SRC[k][1] for k in used]}
 

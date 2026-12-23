@@ -103,7 +103,7 @@ PAGES = {
     "related": ["window-tint-law-gcc", "best-window-tint-for-heat", "windshield-protection-film"],
     "video": ("window-film.mp4", "window-film-poster.jpg", "lqip/window-film-poster.jpg"),
     "en": {
-      "title": "Car Window Tint & Heat Rejection Film in the UAE & GCC | TRORO",
+      "title": "Car Window Tint & Heat Rejection Film: UAE & GCC | TRORO",
       "desc": "Heat-rejecting car window tint for Gulf summers. TRORO GS and MQ films reject up to 99.8% of infrared heat and block up to 100% of UV.",
       "crumb": "Window tinting",
       "label": "Car window tinting · UAE &amp; GCC",

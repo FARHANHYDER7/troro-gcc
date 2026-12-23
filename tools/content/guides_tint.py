@@ -8,7 +8,7 @@ TINT_LAW = {
   "slug": "window-tint-law-gcc", "img": ("film/gs.jpg", 480, 640), "group": "tint",
   "related": ["best-window-tint-for-heat", "windshield-protection-film"],
   "en": {
-    "title": "Window Tint Law in the GCC 2026: UAE, Saudi, Qatar, Kuwait | TRORO",
+    "title": "Window Tint Law 2026: UAE, Saudi, Qatar & Kuwait | TRORO",
     "desc": "Tint limits in the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman in 2026, with windshield rules, fines and links to the reports behind them.",
     "crumb": "Window tint laws in the GCC", "card": "Tint limits, windshield rules and fines for all six GCC countries.",
     "label": "Legal guide · Window tint",
