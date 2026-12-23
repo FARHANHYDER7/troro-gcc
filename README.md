@@ -110,6 +110,10 @@ translations **from the homepage**. So: edit the homepage, then rebuild.
 
 Pushing to `main` deploys to production automatically.
 
+> **First time?** The Vercel ↔ GitHub connection is a one-time setup —
+> see [`docs/VERCEL-SETUP.md`](docs/VERCEL-SETUP.md). Until it's done, deploys
+> still go out over the Vercel CLI and nothing here is affected.
+
 ```bash
 git add -A
 git commit -m "what changed"
@@ -157,5 +161,6 @@ examples of mistakes already made and fixed once:
 | File | What's in it |
 |---|---|
 | [`docs/HANDOVER.md`](docs/HANDOVER.md) | Accounts, domain, DNS, what to change first |
+| [`docs/VERCEL-SETUP.md`](docs/VERCEL-SETUP.md) | One-time: connect this repo to Vercel |
 | [`docs/CONTENT-RULES.md`](docs/CONTENT-RULES.md) | Claims, regional law, review policy |
 | [`docs/SEO.md`](docs/SEO.md) | Current search position, what's been done, what's next |
